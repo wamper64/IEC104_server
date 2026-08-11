@@ -1,0 +1,4 @@
+asyncio==3.4.3
+jsonschema==4.19.2
+colorama==0.4.6
+psutil==5.9.5

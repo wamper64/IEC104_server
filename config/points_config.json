@@ -1,0 +1,129 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 2404,
+    "common_address": 1,
+    "test_mode": true
+  },
+  "points": {
+    "telemetry": [
+      {
+        "address": 1638401,
+        "name": "温度1",
+        "type": "float",
+        "unit": "°C",
+        "min_value": -50.0,
+        "max_value": 150.0,
+        "initial_value": 25.0,
+        "simulate": true,
+        "change_rate": 0.1
+      },
+      {
+        "address": 1638402,
+        "name": "压力1",
+        "type": "float",
+        "unit": "MPa",
+        "min_value": 0.0,
+        "max_value": 10.0,
+        "initial_value": 2.5,
+        "simulate": true,
+        "change_rate": 0.05
+      },
+      {
+        "address": 1638403,
+        "name": "流量1",
+        "type": "float",
+        "unit": "m³/h",
+        "min_value": 0.0,
+        "max_value": 1000.0,
+        "initial_value": 500.0,
+        "simulate": true,
+        "change_rate": 1.0
+      },
+      {
+        "address": 1638404,
+        "name": "液位1",
+        "type": "float",
+        "unit": "m",
+        "min_value": 0.0,
+        "max_value": 20.0,
+        "initial_value": 10.0,
+        "simulate": true,
+        "change_rate": 0.2
+      },
+      {
+        "address": 1638405,
+        "name": "电流1",
+        "type": "float",
+        "unit": "A",
+        "min_value": 0.0,
+        "max_value": 1000.0,
+        "initial_value": 100.0,
+        "simulate": true,
+        "change_rate": 2.0
+      }
+    ],
+    "teleindication": [
+      {
+        "address": 1638401,
+        "name": "泵1运行状态",
+        "type": "single",
+        "initial_value": false,
+        "simulate": true,
+        "change_interval": 30
+      },
+      {
+        "address": 1638402,
+        "name": "阀门1状态",
+        "type": "single",
+        "initial_value": true,
+        "simulate": true,
+        "change_interval": 45
+      },
+      {
+        "address": 1638403,
+        "name": "故障报警",
+        "type": "single",
+        "initial_value": false,
+        "simulate": true,
+        "change_interval": 60
+      },
+      {
+        "address": 1638404,
+        "name": "高液位报警",
+        "type": "single",
+        "initial_value": false,
+        "simulate": true,
+        "change_interval": 40
+      },
+      {
+        "address": 1638405,
+        "name": "低液位报警",
+        "type": "single",
+        "initial_value": false,
+        "simulate": true,
+        "change_interval": 50
+      }
+    ],
+    "telecontrol": [
+      {
+        "address": 1638401,
+        "name": "泵1启停控制",
+        "type": "single",
+        "command_timeout": 5
+      },
+      {
+        "address": 1638402,
+        "name": "阀门1控制",
+        "type": "single",
+        "command_timeout": 5
+      },
+      {
+        "address": 1638403,
+        "name": "复位报警",
+        "type": "single",
+        "command_timeout": 3
+      }
+    ]
+  }
+}
